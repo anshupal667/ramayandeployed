@@ -1,31 +1,21 @@
-
-
 html, body {
-  margin: 0;
-  scroll-behavior: smooth; /* Enables smooth scrolling */
-  /* overflow: hidden; Prevents default scrolling */
+ margin: 0;
+ scroll-behavior: smooth; /* Enables smooth scrolling */
+ /* overflow: hidden; Prevents default scrolling */
 }
-
 .main-container {
-  height: 100vh;
-  overflow-y: scroll;
-  scroll-snap-type: y mandatory;
-  scroll-behavior: smooth;
+ height: 100vh;
+ overflow-y: scroll;
+ scroll-snap-type: y mandatory;
+ scroll-behavior: smooth;
 }
-
-
-
 nav a {
-  text-decoration: none;
-  color: black;
+ text-decoration: none;
+ color: #0d6efd; /* Blue color */
 }
-
 nav a:hover {
-  text-decoration: underline;
+ text-decoration: underline;
 }
-
-
-*{
-  font-family: unbounded;
-  font-style: normal;
+*{ font-family: unbounded;
+ font-style: normal;
 }
